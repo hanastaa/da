@@ -1,0 +1,110 @@
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Denah Rumah Sesuai Layout</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    /* Custom widths and heights based on the image measurements */
+    .w-11_75 { width: 11.75rem; }
+    .w-6_9 { width: 6.9rem; }
+    .w-4_19 { width: 4.19rem; }
+    .w-4_25 { width: 4.25rem; }
+    .w-7_15 { width: 7.15rem; }
+    .w-2_5 { width: 2.5rem; }
+    .w-2 { width: 2rem; }
+    .h-33 { height: 33rem; }
+    .h-11_5 { height: 11.5rem; }
+    .h-8 { height: 8rem; }
+    .h-7 { height: 7rem; }
+    .h-5_85 { height: 5.85rem; }
+    .h-5_15 { height: 5.15rem; }
+    .h-4_5 { height: 4.5rem; }
+    .h-2_75 { height: 2.75rem; }
+  </style>
+</head>
+<body class="bg-gray-50 flex justify-center items-center min-h-screen p-4">
+  <div class="relative bg-white border border-black" style="width: 29.17rem; height: 33rem;">
+    <!-- Top row -->
+    <div class="flex border-b border-black" style="height: 11.5rem;">
+      <div class="border-r border-black flex items-center justify-center text-xs font-semibold" style="width: 4.25rem;">
+        Musolla
+      </div>
+      <div class="border-r border-black flex items-center justify-center text-xs font-semibold" style="width: 4.19rem;">
+        Lsby
+      </div>
+      <div class="border-r border-black flex items-center justify-center text-xs font-semibold" style="width: 1.26rem;">
+        Meteran
+      </div>
+      <div class="flex items-center justify-center text-xs font-semibold" style="width: 6.9rem;">
+        Kantor KSPPG
+      </div>
+    </div>
+
+    <!-- Middle big blocks -->
+    <div class="flex flex-col border-b border-black" style="height: 16rem;">
+      <div class="border-b border-black flex items-center justify-center text-xs font-semibold" style="height: 8rem;">
+        Pedorsian
+      </div>
+      <div class="flex items-center justify-center text-xs font-semibold relative" style="height: 8rem;">
+        Dapur
+        <div class="absolute bottom-2 right-2 text-[8px] font-normal border border-black px-1 py-[1px]">
+          Prepare
+        </div>
+      </div>
+    </div>
+
+    <!-- Bottom section -->
+    <div class="flex border-t border-black" style="height: 11rem;">
+      <div class="flex flex-col border-r border-black" style="width: 5.85rem;">
+        <div class="border-b border-black flex items-center justify-center text-[9px] font-semibold text-center px-1" style="height: 5.5rem;">
+          Kerng Daging Sayur
+        </div>
+        <div class="flex items-center justify-center text-[9px] font-semibold text-center px-1" style="height: 5.5rem;">
+          Daging Kering Sayur
+        </div>
+      </div>
+      <div class="flex flex-col border-r border-black" style="width: 5.15rem;">
+        <div class="border-b border-black flex items-center justify-center text-[9px] font-semibold text-center px-1" style="height: 5.5rem;">
+          Kerule
+        </div>
+        <div class="flex items-center justify-center text-[9px] font-semibold text-center px-1" style="height: 5.5rem;">
+          Kerule
+        </div>
+      </div>
+      <div class="flex flex-col border-r border-black" style="width: 7.15rem;">
+        <div class="border-b border-black flex items-center justify-center text-[9px] font-semibold text-center px-1 relative" style="height: 5.5rem;">
+          Cuci
+          <div class="absolute top-1 right-1 w-4 h-4 border-2 border-black rounded-full flex items-center justify-center text-[8px] font-bold">
+            2.5
+          </div>
+        </div>
+        <div class="flex items-center justify-center text-[9px] font-semibold text-center px-1 relative" style="height: 5.5rem;">
+          Cuci
+          <div class="absolute top-1 right-1 w-4 h-4 border-2 border-black rounded-full flex items-center justify-center text-[8px] font-bold">
+            2.5
+          </div>
+        </div>
+      </div>
+      <div class="flex flex-col border-l border-black" style="width: 2rem;">
+        <div class="border-b border-black flex items-center justify-center text-[8px] font-semibold text-center px-1" style="height: 5.5rem;">
+          2m
+        </div>
+        <div class="flex items-center justify-center text-[8px] font-semibold text-center px-1" style="height: 5.5rem;">
+          2m
+        </div>
+      </div>
+    </div>
+
+    <!-- Bottom bar -->
+    <div class="flex border-t border-black text-[8px] font-semibold" style="height: 4.5rem;">
+      <div class="border-r border-black flex items-center justify-center" style="width: 9.25rem;">
+        OUT
+      </div>
+      <div class="flex items-center justify-center" style="width: 7.15rem;">
+        4.50 SATUAN
+      </div>
+    </div>
+  </div>
+</body>
+</html>
